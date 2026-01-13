@@ -1,0 +1,57 @@
+:root {
+  /* Keeping the default system font stack */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /*
+    * REMOVED: color-scheme, color, background-color
+    * The React component sets the body background to bg-gray-900.
+  */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*
+  * Keeping basic link styling, though Tailwind also manages links.
+*/
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  /*
+    * REMOVED: display: flex, place-items: center, min-width, min-height
+    * The App component uses min-h-screen on its main div and flexbox/container classes to manage the layout.
+    * Setting body to 100% width and height is usually good practice:
+  */
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 {
+  /* Keeping this generic heading style clear. Tailwind classes in JSX will override this. */
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  /*
+    * REMOVED: All button styling
+    * ALL buttons in the application are styled exclusively with Tailwind classes for consistency and responsiveness.
+  */
+}
+
+/*
+  * REMOVED: Media queries for light mode
+  * The application is designed for a consistent dark theme (bg-gray-900).
+*/
